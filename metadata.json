@@ -1,0 +1,6 @@
+{
+  "name": "KAHU",
+  "description": "Clínica veterinaria KAHU: historia de vida de cada mascota, alertas automáticas de vacunas, desparasitación, corte y concentrado, y portal para dueños.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
